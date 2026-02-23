@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Urban Union Admin Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;family=Pretendard:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1976D2",
+                        "urban-blue": "#1976D2",
+                        "background-light": "#ffffff",
+                        "background-dark": "#1e1d14",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"],
+                        "body": ["Pretendard", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Pretendard', sans-serif;
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex justify-center items-center">
+<div class="relative w-full max-w-md bg-white dark:bg-background-dark min-h-screen flex flex-col shadow-2xl overflow-hidden p-8">
+<header class="flex justify-center pt-16 pb-12">
+<div class="w-24 h-24 bg-blue-50 dark:bg-blue-900/20 rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary text-5xl">lock</span>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center w-full max-w-sm mx-auto">
+<h1 class="text-2xl font-bold text-center text-slate-900 dark:text-white mb-2 leading-snug">
+            관리자 패스코드를<br/>입력하세요.
+        </h1>
+<p class="text-slate-500 dark:text-slate-400 text-sm text-center mb-10">
+            관리자 권한이 필요한 서비스입니다.
+        </p>
+<div class="w-full relative group">
+<input class="w-full h-14 pl-4 pr-12 text-lg rounded-xl border-2 border-slate-200 focus:border-primary focus:ring-0 transition-colors bg-slate-50 dark:bg-slate-800 dark:border-slate-700 text-slate-900 dark:text-white placeholder:text-slate-400" placeholder="비밀번호" type="password"/>
+<div class="absolute right-4 top-1/2 -translate-y-1/2 text-slate-400">
+<span class="material-symbols-outlined text-xl">key</span>
+</div>
+</div>
+<div class="mt-6 w-full flex justify-center">
+<a class="text-sm text-slate-400 hover:text-primary transition-colors underline decoration-slate-300 underline-offset-4" href="#">
+                패스코드를 잊으셨나요?
+            </a>
+</div>
+</main>
+<footer class="mt-auto w-full pb-8">
+<button class="w-full h-14 bg-primary hover:bg-blue-700 active:bg-blue-800 text-white text-lg font-bold rounded-xl shadow-lg shadow-blue-500/30 transition-all transform active:scale-[0.98] flex items-center justify-center gap-2">
+            접속하기
+            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</footer>
+</div>
+
+</body></html>

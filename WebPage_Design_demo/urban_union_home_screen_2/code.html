@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Urban Union Home Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;family=Pretendard:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1976D2",
+                        "urban-blue": "#1976D2",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#1e1d14",
+                        "status-recruiting": "#1976D2",
+                        "status-closing": "#F57C00",
+                        "status-ended": "#757575",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"],
+                        "body": ["Pretendard", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }.no-scrollbar {
+            -ms-overflow-style: none;scrollbar-width: none;}
+        body {
+            font-family: 'Pretendard', sans-serif;
+        }
+        h1, h2, h3, .font-display {
+            font-family: 'Pretendard', sans-serif;}
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex justify-center">
+<div class="relative w-full max-w-md bg-background-light dark:bg-background-dark min-h-screen flex flex-col shadow-2xl overflow-hidden">
+<header class="bg-urban-blue px-5 py-4 pt-12 pb-6 flex items-center justify-between sticky top-0 z-50">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-white text-3xl">volunteer_activism</span>
+<h1 class="text-white text-xl font-bold font-display tracking-tight">어반 유니온</h1>
+</div>
+<div class="flex gap-4">
+<button class="text-white relative">
+<span class="material-symbols-outlined text-2xl">notifications</span>
+<span class="absolute top-0 right-0 h-2.5 w-2.5 bg-red-500 rounded-full border-2 border-urban-blue"></span>
+</button>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto no-scrollbar pb-8">
+<div class="p-4">
+<div class="relative w-full h-64 rounded-xl overflow-hidden shadow-lg group">
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent z-10"></div>
+<img alt="Community volunteers gardening together in warm sunlight" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Community volunteers gardening together in warm sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-bsZ-yVnTDPSapC8t7-QRsPnKtq4yF7fjBNS9gpdfbSuLbYoaiC9S5nDJYCVvBYZDwm-MyCo6ePs7yXq0mp885jcIBg0hpiSj8-UAblP6Ot8zYZUfJi5oW9XNu3repa4nPHWba3lBvq6XuUU95xNFRIy2f4vfWhKe9d2FM_dqBoNqRSRBqwJdomt-KV1UJULCAg3uK2ZuLF8UrumfX6c29-qA4r08YPXrgbym8L9KWoEaXpKU6zEDKucZYONf8AU2wKGPJTa5qPjw"/>
+<div class="absolute bottom-0 left-0 p-5 z-20 w-full">
+<h2 class="text-white text-2xl font-bold font-display leading-tight mb-2">
+                            어반 유니온,<br/>우리 아파트의<br/>따뜻한 연결고리
+                        </h2>
+<button class="mt-2 px-4 py-2 bg-primary hover:bg-primary/90 text-white text-sm font-semibold rounded-lg shadow-sm backdrop-blur-sm transition-colors">
+                            자세히 보기
+                        </button>
+</div>
+</div>
+</div>
+<div class="px-4 mb-2">
+<div class="flex items-center gap-3 bg-white dark:bg-white/5 border border-slate-200 dark:border-slate-700 p-3 rounded-lg shadow-sm">
+<div class="bg-blue-100 dark:bg-blue-900/30 p-1.5 rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400 text-xl">campaign</span>
+</div>
+<div class="flex-1 overflow-hidden">
+<p class="text-slate-700 dark:text-slate-300 text-sm font-medium truncate">
+                            📢 공지사항: 이번 주 토요일 아파트 대청소가 예정되어 있습니다!
+                        </p>
+</div>
+<span class="material-symbols-outlined text-slate-400 text-lg">chevron_right</span>
+</div>
+</div>
+<div class="w-full overflow-x-auto no-scrollbar pl-4 py-4 mb-2">
+<div class="flex gap-3 pr-4">
+<button class="shrink-0 px-5 py-2.5 bg-urban-blue text-white rounded-full text-base font-semibold shadow-md transition-transform active:scale-95">
+                        전체
+                    </button>
+<button class="shrink-0 px-5 py-2.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 rounded-full text-base font-medium whitespace-nowrap hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors">
+                        환경 🌱
+                    </button>
+<button class="shrink-0 px-5 py-2.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 rounded-full text-base font-medium whitespace-nowrap hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors">
+                        나눔 🤝
+                    </button>
+<button class="shrink-0 px-5 py-2.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 rounded-full text-base font-medium whitespace-nowrap hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors">
+                        건강 🧘
+                    </button>
+<button class="shrink-0 px-5 py-2.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 rounded-full text-base font-medium whitespace-nowrap hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors">
+                        교육 📚
+                    </button>
+</div>
+</div>
+<div class="flex flex-col gap-6 px-4 pb-8">
+<div class="bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="relative aspect-video w-full overflow-hidden">
+<img alt="Group of people planting flowers in a community garden" class="w-full h-full object-cover" data-alt="Group of people planting flowers in a community garden" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeLCZWlgoUyhk1EQaCpgevbiEpYrFyv064rS5rAN5nOtV8FQIlPpdtyLUlxvyix6FxTu7np8VuXlQqA5XRkeljRDqFTFND8nNIwez2Fk4DXZ0r8ZTyfhqT7a0z8iJfqUtSlkE_9ePAN1fqSJC-yZqO7g6ltygPigHfg6fQIK4szINIHPD9GMmP_zWCQbGeE2ZWG9bRE4muLfPHqX1w3tpbvEsASd-TyJNfzwbh7Vf3DejCw9J7_wzQ1D_sUzYz4gBT-aJFbDzozb1_"/>
+<div class="absolute top-3 left-3">
+<span class="px-3 py-1 bg-status-recruiting text-white text-xs font-bold uppercase tracking-wider rounded-full shadow-sm backdrop-blur-md bg-opacity-90">
+                                모집중
+                            </span>
+</div>
+</div>
+<div class="p-5">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white leading-tight mb-2">봄맞이 아파트 화단 가꾸기</h3>
+<div class="flex flex-col gap-2 mb-4">
+<div class="flex items-center text-slate-500 dark:text-slate-400 text-sm font-medium">
+<span class="material-symbols-outlined text-lg mr-1.5">calendar_today</span>
+                                4월 15일 (토) • 오전 10:00
+                            </div>
+<div class="flex items-center text-slate-500 dark:text-slate-400 text-sm font-medium">
+<span class="material-symbols-outlined text-lg mr-1.5">location_on</span>
+                                중앙 공원 앞
+                            </div>
+</div>
+<div class="flex items-center justify-end border-t border-slate-100 dark:border-slate-700 pt-4">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-3 px-4 rounded-lg text-sm flex items-center justify-center transition-colors shadow-sm">
+                                활동 알아보기
+                            </button>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="relative aspect-video w-full overflow-hidden">
+<img alt="Box of fresh vegetables and food for donation" class="w-full h-full object-cover" data-alt="Box of fresh vegetables and food for donation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDecIVMV5LdeUF6Av2njj_nPF62ub9Q3sx_Vf2yEr43PIcThewtn-OOCeQ5QCKYjY_81ovFxTdFERPpuOiiq_E4C65xY8USdlcnNm6bTlopjgccXseuglGz3fcO69mTBeVmh_YtpfA-9qX1NrrepB9_qe410HIW0-PPb87NnCs6np7o92cfxs_qk11k4GZfB_O0qWlEjai-jvtkLZdGG62ZBOPVf8xSETB9876rHa7e613G8leJlZUNqW8bdlnyfgIkEy6nx12hM1a8"/>
+<div class="absolute top-3 left-3">
+<span class="px-3 py-1 bg-status-closing text-white text-xs font-bold uppercase tracking-wider rounded-full shadow-sm backdrop-blur-md bg-opacity-90">
+                                마감임박
+                            </span>
+</div>
+</div>
+<div class="p-5">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white leading-tight mb-2">지역 보호소 음식 기부</h3>
+<div class="flex flex-col gap-2 mb-4">
+<div class="flex items-center text-slate-500 dark:text-slate-400 text-sm font-medium">
+<span class="material-symbols-outlined text-lg mr-1.5">schedule</span>
+                                내일 마감 • 오후 6:00 까지
+                            </div>
+<div class="flex items-center text-slate-500 dark:text-slate-400 text-sm font-medium">
+<span class="material-symbols-outlined text-lg mr-1.5">location_on</span>
+                                커뮤니티 센터 로비
+                            </div>
+</div>
+<div class="flex items-center justify-end border-t border-slate-100 dark:border-slate-700 pt-4">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-3 px-4 rounded-lg text-sm flex items-center justify-center transition-colors shadow-sm">
+                                활동 알아보기
+                            </button>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-700 opacity-80 grayscale-[0.5]">
+<div class="relative aspect-video w-full overflow-hidden">
+<img alt="Yoga mats rolled up in a bright gym studio" class="w-full h-full object-cover" data-alt="Yoga mats rolled up in a bright gym studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWYWL7OepZsDPBDGvrJz4sXNUwntupWqsg-FrpIRNXZhyDYyby2CYu3DmEx_O-ErAP7qHHlnYQ8tw29v-Q2bx1WqbGfMCFZMfjqhbCoRUykh2zdN4Tmmveb3Qunov8ZHBYVb6KI1L3i5Slfvb0kO2IMlRzJVQjMTXDCSDjFn45YOw25oCFfxvVqvrLFf75x_a5CX9OP0KYwxyPaVq9Wc8hvOYbFUPWRKX_nW53wbXdCTonn20brBNNXlnfIUiQifvrXglmsc3rg32u"/>
+<div class="absolute top-3 left-3">
+<span class="px-3 py-1 bg-status-ended text-white text-xs font-bold uppercase tracking-wider rounded-full shadow-sm backdrop-blur-md bg-opacity-90">
+                                종료
+                            </span>
+</div>
+</div>
+<div class="p-5">
+<h3 class="text-xl font-bold text-slate-700 dark:text-slate-300 leading-tight mb-2">아침 요가 클래스</h3>
+<div class="flex flex-col gap-2 mb-4">
+<div class="flex items-center text-slate-400 dark:text-slate-500 text-sm font-medium">
+<span class="material-symbols-outlined text-lg mr-1.5">event_available</span>
+                                4월 10일 (월) 종료됨
+                            </div>
+<div class="flex items-center text-slate-400 dark:text-slate-500 text-sm font-medium">
+<span class="material-symbols-outlined text-lg mr-1.5">location_on</span>
+                                옥상 테라스
+                            </div>
+</div>
+<div class="flex items-center justify-end border-t border-slate-100 dark:border-slate-700 pt-4">
+<button class="w-full bg-slate-300 dark:bg-slate-700 text-slate-500 dark:text-slate-400 font-bold py-3 px-4 rounded-lg text-sm flex items-center justify-center cursor-not-allowed">
+                                모집 마감
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

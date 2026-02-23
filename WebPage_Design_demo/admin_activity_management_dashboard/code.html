@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>관리자 활동 관리 대시보드</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1976D2","background-light": "#f8f9fa",
+              "background-dark": "#121212",
+              "neutral-surface": "#ffffff",
+              "neutral-surface-dark": "#1e1e1e",
+              "text-main": "#1a1a1a",
+              "text-main-dark": "#e0e0e0",
+              "text-sub": "#5f6368",
+              "text-sub-dark": "#9aa0a6",
+            },
+            fontFamily: {
+              "display": ["Noto Sans KR", "Lexend", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+            boxShadow: {
+                'card': '0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(0, 0, 0, 0.03)',
+                'fab': '0 4px 6px -1px rgba(25, 118, 210, 0.3), 0 2px 4px -1px rgba(25, 118, 210, 0.15)'
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            -webkit-tap-highlight-color: transparent;
+        }::-webkit-scrollbar {
+            width: 0px;
+            background: transparent;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-text-main dark:text-text-main-dark min-h-screen flex flex-col relative">
+<header class="sticky top-0 z-50 w-full bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md border-b border-primary/10 dark:border-primary/20 px-4 py-3 pb-2 pt-safe-top">
+<div class="flex items-center justify-between max-w-md mx-auto w-full">
+<h1 class="text-xl font-bold tracking-tight text-primary dark:text-blue-400">어반 유니온 관리자</h1>
+<button class="flex items-center gap-1 px-3 py-1.5 rounded-full hover:bg-primary/10 transition-colors text-text-sub dark:text-text-sub-dark text-sm font-semibold">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span>로그아웃</span>
+</button>
+</div>
+</header>
+<main class="flex-1 w-full max-w-md mx-auto p-4 pb-24 flex flex-col gap-4">
+<div class="grid grid-cols-2 gap-3 mb-2">
+<div class="bg-neutral-surface dark:bg-neutral-surface-dark p-3 rounded-xl shadow-card border border-primary/5">
+<p class="text-xs font-medium text-text-sub dark:text-text-sub-dark uppercase tracking-wide">진행 중인 활동</p>
+<p class="text-2xl font-bold text-primary dark:text-blue-400 mt-1">12</p>
+</div>
+<div class="bg-neutral-surface dark:bg-neutral-surface-dark p-3 rounded-xl shadow-card border border-primary/5">
+<p class="text-xs font-medium text-text-sub dark:text-text-sub-dark uppercase tracking-wide">대기 중</p>
+<p class="text-2xl font-bold text-text-main dark:text-white mt-1">4</p>
+</div>
+</div>
+<div class="flex items-center justify-between px-1">
+<h2 class="text-lg font-semibold text-text-main dark:text-white">예정된 활동</h2>
+<button class="text-primary text-sm font-medium hover:underline">전체 보기</button>
+</div>
+<div class="group relative flex bg-neutral-surface dark:bg-neutral-surface-dark p-3 rounded-xl shadow-card border border-primary/10 dark:border-primary/20 transition-all hover:shadow-md">
+<div class="flex flex-1 gap-3 items-start overflow-hidden">
+<div class="shrink-0 h-[80px] w-[80px] rounded-lg overflow-hidden bg-gray-200 relative">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Park cleanup event with volunteers" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAtVoyBR5sPTBuB1wV2MNA3fs310Dm0fnGA1kGheWJYSanTfzXL4gcJyg_U5Qu3k4d7m07mOyMx3sQ7C3743I6ZaUvIR7mi0sT30xyi1hLktlgkJ6hZ8LIw8l0Y96vQpKaSRSFjA3b5C-6395iNv8HAdsp7ZNLXTs6p4DJbSLw1O8IEMC3KGVtJ14iPxj3FeGnP9GUexICE233A96jJngpDtbL7KGyQIpulT94f0Lk-VNUgdWEw0btYzcYI5OXjEega1-weZJ5D1ORm');"></div>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+<div class="flex flex-col justify-center min-w-0 h-full py-0.5">
+<div class="flex items-center gap-2 mb-1">
+<span class="inline-flex items-center rounded-full bg-blue-100 dark:bg-blue-900/30 px-2 py-0.5 text-xs font-medium text-blue-700 dark:text-blue-300 ring-1 ring-inset ring-blue-600/20">진행중</span>
+</div>
+<h3 class="text-base font-semibold leading-tight text-text-main dark:text-white truncate pr-2">다운타운 공원 청소</h3>
+<div class="flex items-center gap-1 mt-1 text-sm text-text-sub dark:text-text-sub-dark">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span class="truncate">10월 12일, 오전 09:00</span>
+</div>
+<div class="flex items-center gap-1 mt-0.5 text-sm text-text-sub dark:text-text-sub-dark">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span class="truncate">센트럴 파크</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col justify-center gap-2 ml-2 pl-2 border-l border-gray-100 dark:border-gray-800">
+<button aria-label="수정" class="p-2 text-primary hover:bg-primary/10 rounded-lg transition-colors group-hover/edit">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button aria-label="삭제" class="p-2 text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+<div class="group relative flex bg-neutral-surface dark:bg-neutral-surface-dark p-3 rounded-xl shadow-card border border-primary/10 dark:border-primary/20 transition-all hover:shadow-md opacity-80">
+<div class="flex flex-1 gap-3 items-start overflow-hidden">
+<div class="shrink-0 h-[80px] w-[80px] rounded-lg overflow-hidden bg-gray-200 relative">
+<div class="absolute inset-0 bg-cover bg-center grayscale" data-alt="Community garden preparation work" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCtQWDUt2pJ2-tBsQhqODR3yky9-tQzGtLPHpT1k5mUjTV9o_YpX5jW7D_ndtJAR6QXu9O124BkjxgPz45wIcn9AQA4gknw1vWL_7XsMR_YWyF-D4Pk40pFoil1sdXplfgmZ5l1-Lou81vHZsS3cgnMG8-WqkJJbYT4GtuImVYFr72vFYsDrb5T9WwJP_zbpWQ76qTpn5lr_tjXzBBQ2hlIV1qNOwwkkY1cZCZekeHL09DBjgJ8emMTmVCjdxyoI17DfVnxp2wJOiqg');"></div>
+</div>
+<div class="flex flex-col justify-center min-w-0 h-full py-0.5">
+<div class="flex items-center gap-2 mb-1">
+<span class="inline-flex items-center rounded-full bg-gray-100 dark:bg-gray-800 px-2 py-0.5 text-xs font-medium text-gray-600 dark:text-gray-400 ring-1 ring-inset ring-gray-500/10">임시저장</span>
+</div>
+<h3 class="text-base font-semibold leading-tight text-text-main dark:text-white truncate pr-2">커뮤니티 정원 준비</h3>
+<div class="flex items-center gap-1 mt-1 text-sm text-text-sub dark:text-text-sub-dark">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span class="truncate">10월 15일, 오전 10:00</span>
+</div>
+<div class="flex items-center gap-1 mt-0.5 text-sm text-text-sub dark:text-text-sub-dark">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span class="truncate">4번가 정원</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col justify-center gap-2 ml-2 pl-2 border-l border-gray-100 dark:border-gray-800">
+<button aria-label="수정" class="p-2 text-primary hover:bg-primary/10 rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button aria-label="삭제" class="p-2 text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+<div class="group relative flex bg-neutral-surface dark:bg-neutral-surface-dark p-3 rounded-xl shadow-card border border-primary/10 dark:border-primary/20 transition-all hover:shadow-md">
+<div class="flex flex-1 gap-3 items-start overflow-hidden">
+<div class="shrink-0 h-[80px] w-[80px] rounded-lg overflow-hidden bg-gray-200 relative">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Volunteers sorting food at drive" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCtD6ANXWDhRkBnR07uQoSctLS44tsM4udQIL85PCNUH6_vBzraGNGR1T7o8Q58c4aBRUfCwAsvVKzpM6z5aqlX8XyBqZDB9s-UQ4iMIy6Y1hetitqOvUGnRKmzx1MPWFP42jG8giEhs2Ez6cY1cG5FBkPXbc8CeqrpYc9JOrpQ54BaX2wSIfqFCOAvfqxlEW_Ea8ykDm6_jqR0hnLRU3O_RSz0ltxaLcTZh2jM1ANAiRDojcw1XYQG_V46bDPZpxX9i7QE3EnO-d_J');"></div>
+</div>
+<div class="flex flex-col justify-center min-w-0 h-full py-0.5">
+<div class="flex items-center gap-2 mb-1">
+<span class="inline-flex items-center rounded-full bg-blue-100 dark:bg-blue-900/30 px-2 py-0.5 text-xs font-medium text-blue-700 dark:text-blue-300 ring-1 ring-inset ring-blue-600/20">진행중</span>
+</div>
+<h3 class="text-base font-semibold leading-tight text-text-main dark:text-white truncate pr-2">푸드 드라이브 물류</h3>
+<div class="flex items-center gap-1 mt-1 text-sm text-text-sub dark:text-text-sub-dark">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span class="truncate">10월 20일, 오전 08:30</span>
+</div>
+<div class="flex items-center gap-1 mt-0.5 text-sm text-text-sub dark:text-text-sub-dark">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span class="truncate">커뮤니티 센터</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col justify-center gap-2 ml-2 pl-2 border-l border-gray-100 dark:border-gray-800">
+<button aria-label="수정" class="p-2 text-primary hover:bg-primary/10 rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button aria-label="삭제" class="p-2 text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+<div class="group relative flex bg-neutral-surface dark:bg-neutral-surface-dark p-3 rounded-xl shadow-card border border-primary/10 dark:border-primary/20 transition-all hover:shadow-md">
+<div class="flex flex-1 gap-3 items-start overflow-hidden">
+<div class="shrink-0 h-[80px] w-[80px] rounded-lg overflow-hidden bg-gray-200 relative">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Recycling initiative in urban area" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDV_ksd0K76EUT2Dv8yPlCM-fteYxohe9CmB5vbktNNqb_pUP84ZhMsPUKo3FxQm6tRTWlGkGcS4H8vCHuBOaZS0glScd4kMU4aI9uPEhAeMIgt-nRXA-JDUnzulHA4Gt-4YM2cUvJTjelHWI0fkzMMQRdfro9LYhD7gUkh2qaVLBmJVaBytKHdbNmu_v6ll8Pxopmk_sUa_N6bPuZpjNgNh97zRPmIRFRxIKcO1kB7vYy4_TMrOnnKyyAQbrzyIhqmg6iM3d1NM3mO');"></div>
+</div>
+<div class="flex flex-col justify-center min-w-0 h-full py-0.5">
+<div class="flex items-center gap-2 mb-1">
+<span class="inline-flex items-center rounded-full bg-yellow-100 dark:bg-yellow-900/30 px-2 py-0.5 text-xs font-medium text-yellow-800 dark:text-yellow-300 ring-1 ring-inset ring-yellow-600/20">예정</span>
+</div>
+<h3 class="text-base font-semibold leading-tight text-text-main dark:text-white truncate pr-2">도시 재활용 이니셔티브</h3>
+<div class="flex items-center gap-1 mt-1 text-sm text-text-sub dark:text-text-sub-dark">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span class="truncate">10월 25일, 오후 02:00</span>
+</div>
+<div class="flex items-center gap-1 mt-0.5 text-sm text-text-sub dark:text-text-sub-dark">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span class="truncate">웨스트 엔드</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col justify-center gap-2 ml-2 pl-2 border-l border-gray-100 dark:border-gray-800">
+<button aria-label="수정" class="p-2 text-primary hover:bg-primary/10 rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button aria-label="삭제" class="p-2 text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+</main>
+<div class="fixed bottom-6 right-6 z-40">
+<button class="flex items-center justify-center h-16 w-16 bg-primary text-white rounded-full shadow-fab hover:scale-105 active:scale-95 transition-transform duration-200 group focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary">
+<span class="material-symbols-outlined text-4xl font-light">add</span>
+<span class="sr-only">새 활동 등록</span>
+</button>
+</div>
+
+</body></html>

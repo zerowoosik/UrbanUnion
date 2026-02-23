@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Activity Detail Bottom Sheet</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1976D2",
+                        "accent-blue": "#1976D2",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#1e1d14",
+                        "surface-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Sans KR", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "2xl": "2rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-slate-300 font-display flex justify-center items-end min-h-screen">
+<div class="relative w-full max-w-md h-[90vh] bg-black/20 overflow-hidden shadow-2xl rounded-t-[2rem] flex flex-col justify-end">
+<div class="w-full bg-background-light dark:bg-background-dark rounded-t-[2rem] flex flex-col h-[85vh] shadow-[0_-4px_20px_rgba(0,0,0,0.1)] relative overflow-hidden animate-slide-up">
+<div class="w-full flex justify-center pt-3 pb-1 shrink-0 bg-background-light z-10">
+<div class="h-1.5 w-12 rounded-full bg-stone-300"></div>
+</div>
+<button class="absolute top-4 right-4 z-20 p-2 rounded-full bg-white/80 backdrop-blur-sm text-stone-600 hover:bg-white transition-colors shadow-sm">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+<div class="flex-1 overflow-y-auto no-scrollbar pb-28"> 
+<div class="px-4 mt-2">
+<div class="w-full aspect-video rounded-xl bg-gray-200 overflow-hidden relative shadow-sm">
+<img alt="Community garden volunteers planting in sunlight" class="w-full h-full object-cover" data-alt="Community garden volunteers planting in sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABLyToB2-D9_H-_cYOK4mVlGElJL2XCbjhEJCoxfTbqSZXkVUHaNnfnnMWJDgDJm_1r2YsfPEiLpBRORenPvXiXdEWlHbLYW7itzdYc1y24qS4yReuDQq-7OZJyBhxPqUzf6moDf_FaHbSvCjRu__T6inZKbpCiDs_A5l7K2sarhMdh2iSRrEvSzwNtuZCVVlqYK2noIiUJCn2LVg5MFCJ8aNlNT8sxH1AEnhB9uAzK7LSJkGtqSwniHebcWwiytSM6kxzyn5fFBvI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent"></div>
+</div>
+</div>
+<div class="px-6 pt-6 pb-2">
+<div class="flex flex-wrap items-center gap-3 mb-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-blue-100 text-primary text-xs font-semibold tracking-wide uppercase">
+                            모집중
+                        </span>
+<span class="inline-flex items-center gap-1 text-xs text-stone-500 font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+                            신청 가능
+                        </span>
+</div>
+<h1 class="text-2xl font-bold text-slate-900 leading-tight mb-1">
+                        커뮤니티 가든 정화 활동
+                    </h1>
+<p class="text-stone-500 text-sm">주최: 어반 유니온 • 1.9km 거리</p>
+</div>
+<div class="px-4 mt-4">
+<div class="bg-surface-light rounded-xl p-4 shadow-sm border border-stone-100 flex flex-col gap-5">
+<div class="flex items-start gap-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-lg bg-blue-50 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">date_range</span>
+</div>
+<div class="flex-1 pt-0.5">
+<p class="text-xs text-stone-400 font-medium uppercase tracking-wider mb-0.5">신청 기간</p>
+<p class="text-slate-800 font-medium text-sm">10월 1일 - 10월 15일</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-lg bg-blue-50 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div class="flex-1 pt-0.5">
+<p class="text-xs text-stone-400 font-medium uppercase tracking-wider mb-0.5">활동 일시</p>
+<p class="text-slate-800 font-medium text-sm">10월 20일 (토) • 오전 9:00 - 오후 12:00</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-lg bg-blue-50 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div class="flex-1 pt-0.5">
+<p class="text-xs text-stone-400 font-medium uppercase tracking-wider mb-0.5">장소</p>
+<p class="text-slate-800 font-medium text-sm">센트럴 파크 북문 입구</p>
+<p class="text-xs text-primary mt-1 font-medium cursor-pointer hover:underline">지도 보기</p>
+</div>
+</div>
+</div>
+</div>
+<div class="px-6 mt-8 mb-6">
+<h3 class="text-lg font-bold text-slate-900 mb-3">활동 상세</h3>
+<div class="prose prose-stone prose-sm text-stone-600 leading-relaxed space-y-4">
+<p>
+                            이웃들과 함께 공원 북쪽 입구를 새롭게 단장해보세요. 겨울 동안 방치되었던 이곳을 봄꽃이 피기 전에 되살리고자 합니다.
+                        </p>
+<p>
+                            자원봉사자들은 새로운 관목 심기, 낙엽 및 잔해 치우기, 나무 울타리 페인트칠 작업을 돕게 됩니다. 정원 가꾸기 경험이 없어도 괜찮습니다. 팀 리더가 모든 과정을 안내해 드립니다.
+                        </p>
+<ul class="list-disc pl-5 space-y-1">
+<li>장갑 및 도구 제공</li>
+<li>간단한 다과 및 생수 제공</li>
+<li>가족 단위 참여 환영</li>
+</ul>
+</div>
+</div>
+<div class="px-6 pb-6">
+<div class="border-t border-stone-200 pt-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-stone-200 overflow-hidden">
+<img alt="Profile of organizer Sarah" class="w-full h-full object-cover" data-alt="Profile of organizer Sarah" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaFCI5bQGOCvjok9aSy3B144GoQgq3tAtbbB1ATDXq5uUpBZM70s4QDzB6p56Zvm6-O0c0LfxnYcpZVVz7rTejx6e6RIBxZGTPYrV7H0kfeukfHQMwSqVMNokAtHnFzblCP7VVJWVOJ38Sb4leB1gbxpk4rwm5VQf_l0_RbNo9El8MpSN_Nt5JPQmW89R0IxhzhxSbLTuwQ9XZT0s2AnNwmGvsAg_yeco3GgWm6NJ5Zg_Qjgia-QhsmS_iO6MnWOVFR-mvmO3-eHCe"/>
+</div>
+<div>
+<p class="text-sm font-bold text-slate-900">Sarah Jenkins</p>
+<p class="text-xs text-stone-500">활동 코디네이터</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full bg-background-light/95 backdrop-blur-md border-t border-stone-100 p-4 pb-8 shadow-[0_-4px_20px_rgba(0,0,0,0.05)] z-30">
+<div class="flex flex-col gap-3">
+<div class="flex justify-between items-center px-1">
+<div class="flex flex-col">
+<span class="text-xs text-stone-500 font-medium uppercase">봉사 인정 시간</span>
+<span class="text-slate-900 font-bold text-lg">3시간</span>
+</div>
+<button class="bg-accent-blue hover:bg-blue-700 text-white font-semibold text-base py-3.5 px-8 rounded-lg shadow-lg shadow-blue-500/30 transition-all active:scale-[0.98] flex-1 ml-6 flex items-center justify-center gap-2">
+<span>지금 신청하기</span>
+<span class="material-symbols-outlined text-[20px]">open_in_new</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<style>.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+
+</body></html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create and Edit Activity Form</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1976D2", // Updated to Blue
+              "background-light": "#f8f7f6",
+              "background-dark": "#1e1d14",
+              "warm-orange": "#D97706",
+            },
+            fontFamily: {
+              "display": ["Lexend", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+            aspectRatio: {
+                '16/9': '16 / 9',
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+          min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col items-center">
+<div class="w-full max-w-md bg-background-light dark:bg-background-dark min-h-screen flex flex-col shadow-xl overflow-hidden relative">
+<header class="sticky top-0 z-20 flex items-center justify-between px-4 py-3 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm border-b border-primary/10 dark:border-white/5">
+<button aria-label="Go back" class="flex size-10 shrink-0 items-center justify-center rounded-full text-slate-900 dark:text-slate-100 hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold leading-tight tracking-tight truncate flex-1 text-center px-2">새 활동 등록</h1>
+<button class="flex h-10 items-center justify-center px-2 text-warm-orange text-base font-bold leading-normal tracking-wide hover:opacity-80 transition-opacity">
+                저장
+            </button>
+</header>
+<main class="flex-1 overflow-y-auto px-4 pb-12 pt-4">
+<div class="mb-8">
+<div class="relative w-full aspect-[16/9] flex flex-col items-center justify-center rounded-xl border-2 border-dashed border-primary/30 bg-primary/5 hover:bg-primary/10 transition-colors cursor-pointer group">
+<div class="flex size-14 items-center justify-center rounded-full bg-primary/10 text-primary mb-3 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">add_a_photo</span>
+</div>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">사진 등록</p>
+<p class="text-slate-400 dark:text-slate-500 text-xs mt-1">16:9 비율 권장</p>
+</div>
+</div>
+<section class="mb-8">
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold mb-3 px-1">상태 선택</h3>
+<div class="flex gap-3 overflow-x-auto pb-2 scrollbar-hide -mx-4 px-4">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary text-white px-5 shadow-sm shadow-primary/20 transition-all">
+<span class="text-sm font-semibold">모집중</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-white/5 border border-primary/20 text-slate-600 dark:text-slate-300 px-5 hover:border-primary/50 transition-all">
+<span class="text-sm font-medium">마감임박</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-white/5 border border-primary/20 text-slate-600 dark:text-slate-300 px-5 hover:border-primary/50 transition-all">
+<span class="text-sm font-medium">종료</span>
+</button>
+</div>
+</section>
+<form class="flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-bold ml-1" for="title">활동 제목</label>
+<input class="w-full rounded-xl border border-primary/20 bg-white dark:bg-white/5 px-4 py-3.5 text-lg font-semibold text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-shadow" id="title" placeholder="예: 마을 정원 가꾸기" type="text" value=""/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-medium ml-1" for="date">날짜</label>
+<div class="relative">
+<input class="w-full rounded-xl border border-primary/20 bg-white dark:bg-white/5 pl-10 pr-4 py-3 text-base text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-shadow" id="date" placeholder="날짜 선택" type="text"/>
+<div class="absolute left-3 top-1/2 -translate-y-1/2 text-primary pointer-events-none flex items-center">
+<span class="material-symbols-outlined text-[20px]">calendar_today</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-medium ml-1" for="time">시간</label>
+<div class="relative">
+<input class="w-full rounded-xl border border-primary/20 bg-white dark:bg-white/5 pl-10 pr-4 py-3 text-base text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-shadow" id="time" placeholder="시간 선택" type="text"/>
+<div class="absolute left-3 top-1/2 -translate-y-1/2 text-primary pointer-events-none flex items-center">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-medium ml-1" for="url">신청 폼 링크</label>
+<div class="relative">
+<div class="absolute left-3 top-3.5 text-slate-400 dark:text-slate-500 pointer-events-none flex items-center">
+<span class="material-symbols-outlined text-[20px]">link</span>
+</div>
+<input class="w-full rounded-xl border border-primary/20 bg-white dark:bg-white/5 pl-10 pr-4 py-3 text-base text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-shadow" id="url" placeholder="https://forms.urban-union.org/..." type="url"/>
+</div>
+<p class="text-xs text-slate-500 px-1">외부 자원봉사 신청 양식 링크를 입력하세요.</p>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-bold ml-1" for="description">활동 상세 설명</label>
+<textarea class="w-full rounded-xl border border-primary/20 bg-white dark:bg-white/5 px-4 py-3 text-base text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-shadow resize-none" id="description" placeholder="활동 내용, 준비물 등 중요한 세부 사항을 적어주세요..." rows="6"></textarea>
+</div>
+</form>
+<div class="mt-10 mb-6 flex justify-center">
+<button class="group flex items-center justify-center gap-2 px-6 py-2 rounded-lg hover:bg-red-50 dark:hover:bg-red-900/10 transition-colors">
+<span class="material-symbols-outlined text-red-600 dark:text-red-400 text-xl group-hover:scale-110 transition-transform">delete</span>
+<span class="text-red-600 dark:text-red-400 font-bold text-base">이 활동 삭제하기</span>
+</button>
+</div>
+</main>
+</div>
+
+</body></html>
