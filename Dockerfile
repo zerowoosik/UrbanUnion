@@ -21,7 +21,7 @@ RUN npm run build
 # ============================================
 # Stage 2: Serve with Nginx
 # ============================================
-FROM nginx:alpine
+FROM docker.io/library/nginx:alpine
 
 # SPA 라우팅을 위한 Nginx 설정
 COPY nginx.conf /etc/nginx/conf.d/default.conf
