@@ -35,7 +35,6 @@
 npm install
 
 # 2. 환경 변수 설정 (Supabase 연동 시)
-cp .env.example .env
 # .env 파일에 VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY 입력
 
 # 3. 로컬 개발 서버 실행
